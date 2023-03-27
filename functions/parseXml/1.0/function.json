@@ -1,0 +1,31 @@
+{
+  "description": "Description",
+  "label": "Parse Xml",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "info": "The request",
+      "name": "request",
+      "label": "Request"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Object"
+        }
+      },
+      "info": "The request",
+      "name": "result",
+      "label": "Request"
+    }
+  ],
+  "yields": "NONE"
+}

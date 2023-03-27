@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "rootDir": "./typescript",
+    "outDir": "functions",
+    "allowJs": false,
+    "target": "es2017",
+    "moduleResolution": "node",
+    "strict": true,
+    "noImplicitAny": false,
+    "esModuleInterop": true
+  },
+  "include": ["./typescript/**/*"],
+  "ts-node": {
+    "files": true
+  }
+}

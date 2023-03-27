@@ -1,0 +1,86 @@
+{
+  "description": "Description",
+  "label": "Upload To Imanage",
+  "category": "iManage",
+  "icon": {
+    "name": "UploadIcon",
+    "color": "Blue"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "customerId",
+      "label": "Customer ID",
+      "info": "The customer id in the format 1234",
+      "configuration": {
+        "placeholder": "1234"
+      }
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "libraryId",
+      "label": "Library ID",
+      "info": "The library id in the format Dev",
+      "configuration": {
+        "placeholder": "Dev"
+      }
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "folderId",
+      "label": "Folder ID",
+      "info": "The folder id in the format Dev!01",
+      "configuration": {
+        "placeholder": "Dev!01"
+      }
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "filename",
+      "label": "Document name",
+      "info": "The name of the document as it should appear in the iManage folder",
+      "configuration": {
+        "placeholder": "Example"
+      }
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "authToken",
+      "label": "authToken",
+      "info": "The authentication token to use in the iManage request",
+      "configuration": {
+        "placeholder": "token"
+      }
+    },
+    {
+      "meta": {
+        "type": "Value",
+        "allowedKinds": ["FILE"]
+      },
+      "name": "fileURL",
+      "label": "File",
+      "info": "The file (url) you want to upload to iManage"
+    },
+    {
+      "name": "result",
+      "label": "Result",
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      }
+    }
+  ],
+  "yields": "NONE"
+}

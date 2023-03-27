@@ -1,0 +1,23 @@
+{
+  "description": "Description",
+  "label": "Select Sql",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "result",
+      "label": "As",
+      "info": "The resulting text merged with the variables."
+    }
+  ],
+  "yields": "NONE"
+}

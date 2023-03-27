@@ -1,0 +1,55 @@
+{
+  "description": "Description",
+  "label": "Webmethods Get One",
+  "category": "WebMethods",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "name",
+      "label": "Name",
+      "info": "The name of the Data API query."
+    },
+    {
+      "meta": {
+        "type": "Object"
+      },
+      "name": "params",
+      "label": "Params",
+      "info": "Parameters of the Data API query."
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "baseUrl",
+      "label": "Base URL",
+      "info": "The base url of this api"
+    },
+    {
+      "meta": {
+        "type": "Map"
+      },
+      "name": "properties",
+      "label": "Properties",
+      "info": "The hubspot properties used in this model and how they translate to the model property names. Use the model property name as the variable name and the hubspot name as the value"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Object"
+        }
+      },
+      "name": "response",
+      "label": "Response",
+      "info": "The Data API compliant query results and the total count."
+    }
+  ],
+  "yields": "NONE"
+}

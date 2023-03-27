@@ -1,0 +1,5 @@
+{
+  "dependencies": [],
+  "functions": ["addRedirectToJwtToken 1.0"],
+  "includes": []
+}

@@ -1,0 +1,48 @@
+{
+  "description": "Fetch an attribute from saml profile parsed by the verify saml step",
+  "label": "Fetch Saml Attribute",
+  "category": "Authentication",
+  "icon": {
+    "name": "BracketsCurly",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Object",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "samlProfile",
+      "label": "SAML Profile",
+      "info": "The profile result from the verify saml step"
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "attributeName",
+      "label": "Attribute Name",
+      "info": "The name of the attribute to fetch from the profile"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "result",
+      "label": "Result",
+      "info": "The result variable"
+    }
+  ],
+  "yields": "NONE"
+}

@@ -1,0 +1,32 @@
+{
+  "description": "Parses a stringified JSON string to a JSON object",
+  "label": "Parse Json",
+  "category": "String Functions",
+  "icon": {
+    "name": "ExpressionIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "input",
+      "label": "JSON value",
+      "info": "The stringified JSON value",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Object"
+        }
+      },
+      "name": "result",
+      "label": "The JSON object as the result",
+      "info": "The result as the parsed JSON object"
+    }
+  ],
+  "yields": "NONE"
+}

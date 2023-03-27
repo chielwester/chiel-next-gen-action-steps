@@ -1,0 +1,41 @@
+{
+  "description": "Description",
+  "label": "Get Param From Request Body",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "request",
+      "label": "The request in text format",
+      "info": "The callback request as input",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "paramName",
+      "label": "Parameter name",
+      "info": "The body parameter name to retrieve from the request body",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "result",
+      "label": "Result variable",
+      "info": "Response"
+    }
+  ],
+  "yields": "NONE"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Description",
+  "label": "Call Openapi",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [],
+  "yields": "NONE"
+}

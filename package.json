@@ -1,0 +1,17 @@
+{
+  "name": "app-functions",
+  "version": "1.0.0",
+  "dependencies": {
+    "Base64": "^1.1.0",
+    "angular-expressions": "^1.1.8",
+    "form-data": "^4.0.0",
+    "fs": "^0.0.1-security",
+    "knex": "^2.3.0",
+    "lodash": "^4.17.15",
+    "node-fetch": "2",
+    "simple-xml2json": "^1.2.3",
+    "tedious": "^15.1.2",
+    "typescript": "^5.0.2"
+  },
+  "private": "true"
+}

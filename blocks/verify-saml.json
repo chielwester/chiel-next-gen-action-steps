@@ -1,0 +1,14 @@
+{
+  "dependencies": [],
+  "functions": [
+    "verifySaml 2.0",
+    "getParamFromRequestBody 1.0",
+    "redirect 1.0",
+    "checkRecordPresent 1.0",
+    "fetchSamlAttribute 1.0",
+    "stringifyJwtToken 1.0",
+    "parseJson 1.0",
+    "createSamlRequest 1.0"
+  ],
+  "includes": []
+}

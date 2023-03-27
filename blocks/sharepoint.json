@@ -1,0 +1,9 @@
+{
+  "dependencies": [],
+  "functions": [
+    "getUseridFromParams 1.0",
+    "refreshAccessToken 1.0",
+    "allSharepointListItems 1.0"
+  ],
+  "includes": []
+}

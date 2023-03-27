@@ -1,0 +1,78 @@
+{
+  "description": "Description",
+  "label": "Generate Pdf",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Model",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "model",
+      "label": "Model",
+      "info": "The model for the result"
+    },
+    {
+      "meta": {
+        "allowedKinds": ["FILE"],
+        "type": "Property",
+        "model": "model",
+        "validations": {
+          "required": true
+        }
+      },
+      "configuration": {
+        "dependsOn": [
+          {
+            "option": "model",
+            "action": "CLEAR"
+          }
+        ]
+      },
+      "name": "property",
+      "label": "Property"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "info": "The HTML template ",
+      "name": "template",
+      "label": "HTML Template"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "info": "The API KEY",
+      "name": "apiKey",
+      "label": "API Key"
+    },
+    {
+      "info": "The resulting file name",
+      "label": "File name",
+      "meta": {
+        "type": "Text"
+      },
+      "name": "fileName"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "result",
+      "label": "As",
+      "info": "The resulting file reference."
+    }
+  ],
+  "yields": "NONE"
+}

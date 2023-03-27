@@ -1,0 +1,31 @@
+{
+  "description": "Description",
+  "label": "Get Userid From Params",
+  "category": "Sharepoint",
+  "icon": {
+    "name": "UserIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Object"
+      },
+      "name": "params",
+      "label": "Params",
+      "info": "Parameters of the Data API query."
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Number"
+        }
+      },
+      "name": "result",
+      "label": "Result variable",
+      "info": "Response"
+    }
+  ],
+  "yields": "NONE"
+}

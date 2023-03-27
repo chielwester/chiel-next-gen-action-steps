@@ -1,0 +1,44 @@
+{
+  "description": "Description",
+  "label": "Add Redirect To Jwt Token",
+  "category": "Misc",
+  "icon": {
+    "color": "Green",
+    "name": "PlusIcon"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "jwtToken",
+      "label": "JWT Token",
+      "info": "The jwt token",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "redirectUrl",
+      "label": "Redirect Url",
+      "info": "The redirect url",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "as",
+      "label": "As",
+      "info": "The resulting jwt Token including the redirect"
+    }
+  ],
+  "yields": "NONE"
+}

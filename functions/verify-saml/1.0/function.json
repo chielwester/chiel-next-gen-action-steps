@@ -1,0 +1,93 @@
+{
+  "description": "Verifies a SAML Response with a certificate and the issuer name to check if the signature is valid and the response is genuine",
+  "label": "Verify Saml",
+  "category": "Authentication",
+  "icon": {
+    "name": "UserKeyIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "issuer",
+      "label": "Issuer",
+      "info": "The issuer like configured in the Settings",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "samlResponse",
+      "label": "SAML Response",
+      "info": "The SAML Response you want to verify",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "certificate",
+      "label": "Certificate",
+      "info": "The certificate that was used to verify the signature",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "azureFunctionsKey",
+      "label": "Azure Functions Access Key",
+      "info": "The Azure Functions Access Key to get access to the verification service",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Object"
+        }
+      },
+      "name": "result",
+      "label": "Response",
+      "info": "The entire decoded response from the SAML Response"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Boolean"
+        }
+      },
+      "name": "verificationResult",
+      "label": "Verification Succesful?",
+      "info": "Checkbox if the verification was succesful or not. Can be used in conditions"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "nameID",
+      "label": "Name ID",
+      "info": "The name ID from the saml response"
+    }
+  ],
+  "yields": "NONE"
+}

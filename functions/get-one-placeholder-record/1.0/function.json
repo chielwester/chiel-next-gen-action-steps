@@ -1,0 +1,39 @@
+{
+  "description": "Description",
+  "label": "Get One Placeholder Record",
+  "category": "JSON Placeholder",
+  "icon": {
+    "name": "ObjectIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "name",
+      "label": "Name",
+      "info": "The name of the Data API query."
+    },
+    {
+      "meta": {
+        "type": "Object"
+      },
+      "name": "params",
+      "label": "Params",
+      "info": "Parameters of the Data API query."
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Object"
+        }
+      },
+      "name": "response",
+      "label": "Response",
+      "info": "The Data API compliant query results and the total count."
+    }
+  ],
+  "yields": "NONE"
+}

@@ -1,0 +1,55 @@
+{
+  "description": "Description",
+  "label": "All Sharepoint List Items",
+  "category": "Sharepoint",
+  "icon": {
+    "name": "DataIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "listId",
+      "label": "The List ID",
+      "info": "The ID of the sharepoint list"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "accessToken",
+      "label": "Access Token",
+      "info": "The Access Token to send requests to sharepoint"
+    },
+    {
+      "meta": {
+        "type": "Map"
+      },
+      "name": "properties",
+      "label": "Properties",
+      "info": "The sharepoint properties used in this model and how they translate to the model property names. Use the model property name as the variable name and the sharepoint name as the value"
+    },
+    {
+      "meta": {
+        "type": "Object"
+      },
+      "name": "params",
+      "label": "Params",
+      "info": "Parameters of the Data API query."
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Object"
+        }
+      },
+      "name": "response",
+      "label": "Response",
+      "info": "The Data API compliant query results and the total count."
+    }
+  ],
+  "yields": "NONE"
+}

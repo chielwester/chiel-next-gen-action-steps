@@ -1,0 +1,56 @@
+{
+  "description": "Description",
+  "label": "Step With Three Property Options",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Model"
+      },
+      "name": "model",
+      "label": "Model",
+      "info": "The associated model"
+    },
+    {
+      "meta": {
+        "type": "Property",
+        "model": "model"
+      },
+      "name": "propertyOne",
+      "label": "Property 1",
+      "info": "Property 1"
+    },
+    {
+      "meta": {
+        "type": "Property",
+        "model": "model"
+      },
+      "name": "propertyTwo",
+      "label": "Property 2",
+      "info": "Property 2"
+    },
+    {
+      "meta": {
+        "type": "Property",
+        "model": "model"
+      },
+      "name": "propertyThree",
+      "label": "Property 3",
+      "info": "Property 43"
+    },
+    {
+      "meta": {
+        "type": "Property",
+        "model": "model"
+      },
+      "name": "propertyFour",
+      "label": "Property 4",
+      "info": "Property 4"
+    }
+  ],
+  "yields": "NONE"
+}

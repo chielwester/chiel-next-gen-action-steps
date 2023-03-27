@@ -1,0 +1,32 @@
+{
+  "description": "Converts a JWT Token from an authenticate user step to a stringified version",
+  "label": "Stringify Jwt Token",
+  "category": "Authentication",
+  "icon": {
+    "color": "Orange",
+    "name": "ExpressionIcon"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "jwtToken",
+      "label": "JWT Token",
+      "info": "The jwt token",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "jwt",
+      "label": "JWT Token as result",
+      "info": "The result as the concatenated string"
+    }
+  ],
+  "yields": "NONE"
+}
