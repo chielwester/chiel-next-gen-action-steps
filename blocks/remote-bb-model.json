@@ -1,0 +1,9 @@
+{
+  "dependencies": ["lodash 4.17.15"],
+  "functions": [
+    "remoteBbModelGetOne 1.0",
+    "remoteBbModelGetAll 1.0",
+    "getJwtTokenViaAction 1.0"
+  ],
+  "includes": ["./functions/modules", "./functions/modules/BettyBlocks"]
+}
