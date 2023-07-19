@@ -1,0 +1,70 @@
+{
+  "description": "Get Access token to use in iManage (data source) steps",
+  "label": "Get HighQ Token",
+  "category": "iManage",
+  "icon": {
+    "name": "UserKeyIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text",
+        "default": "https://integrationbeta.highq.com/integrationbeta/api/oauth2/token"
+      },
+      "name": "tokenUrl",
+      "label": "Token URL",
+      "info": "The HighQ Token URL",
+      "configuration": {
+        "placeholder": ""
+      }
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "clientId",
+      "label": "Client ID",
+      "info": "The iManage Client ID"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "clientSecret",
+      "label": "Client Secret",
+      "info": "The iManage Client Secret"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "refreshToken",
+      "label": "Refresh Token",
+      "info": "The Highq Refresh Token"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "accessToken",
+      "label": "Access Token as",
+      "info": "The resulting Access Token"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "refreshToken",
+      "label": "Refresh Token as",
+      "info": "The resulting Refresh Token"
+    }
+  ],
+  "yields": "NONE"
+}

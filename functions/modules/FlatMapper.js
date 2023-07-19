@@ -5,7 +5,7 @@
 /* eslint-disable no-restricted-syntax */
 /* eslint-disable no-underscore-dangle */
 import cloneDeep from 'lodash/cloneDeep';
-export default class FlatMapper {
+class FlatMapper {
     static set map(newMap) {
         this._map = newMap;
     }
@@ -61,3 +61,4 @@ export default class FlatMapper {
 }
 FlatMapper._map = {};
 FlatMapper._pathDelimiter = '.';
+export default FlatMapper;

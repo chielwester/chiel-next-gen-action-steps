@@ -1,0 +1,57 @@
+{
+  "description": "This action can be used when an API returns property X as type Text/Number, but it should be Number/Text.",
+  "label": "Fix Property Type",
+  "category": "iManage",
+  "icon": {
+    "name": "WrenchIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "label": "input",
+      "name": "input",
+      "meta": {
+        "type": "Value",
+        "allowedKinds": ["STRING", "OBJECT", "ARRAY", "JSON"]
+      }
+    },
+    {
+      "label": "Key name",
+      "name": "keyName",
+      "meta": {
+        "type": "Text"
+      }
+    },
+    {
+      "label": "set to",
+      "name": "setTo",
+      "meta": {
+        "validations": {
+          "required": true
+        },
+        "type": "Select",
+        "values": [
+          {
+            "label": "Text",
+            "value": "text"
+          },
+          {
+            "label": "Number",
+            "value": "number"
+          }
+        ]
+      }
+    },
+    {
+      "label": "as",
+      "name": "as",
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "JSON"
+        }
+      }
+    }
+  ],
+  "yields": "NONE"
+}

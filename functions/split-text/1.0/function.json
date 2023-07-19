@@ -1,0 +1,40 @@
+{
+  "description": "Splits a text to an Array",
+  "label": "Split Text",
+  "category": "Text Functions",
+  "icon": {
+    "name": "VariableIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "text",
+      "label": "Text to split",
+      "info": "The Text you want to split into an array"
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "default": ","
+      },
+      "name": "separator",
+      "label": "The separator",
+      "info": "The separator you want to use, defaults to comma"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Array",
+          "dataType": "STRING"
+        }
+      },
+      "name": "result",
+      "label": "Result"
+    }
+  ],
+  "yields": "NONE"
+}

@@ -1,0 +1,59 @@
+{
+  "description": "Downloads a document from iManage and returns it as base64 encoded string",
+  "label": "downloadImanageDocument",
+  "category": "iManage",
+  "icon": {
+    "color": "Green",
+    "name": "DownloadIcon"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "accessToken",
+      "label": "Access Token",
+      "info": "The Access token for the request",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "customerId",
+      "label": "Customer ID",
+      "info": "The iManage Customer ID",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "libraryId",
+      "label": "Library ID",
+      "info": "The library ID where the document is in",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "documentId",
+      "label": "Document ID",
+      "info": "The ID of the document to download",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "documentasbase64",
+      "label": "The base64 encoded document as",
+      "info": "The base64 encoded document as"
+    }
+  ],
+  "yields": "NONE"
+}

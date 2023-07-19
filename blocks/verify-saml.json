@@ -1,7 +1,7 @@
 {
   "dependencies": [],
   "functions": [
-    "verifySaml 2.0",
+    "verifySaml 2.1",
     "getParamFromRequestBody 1.0",
     "redirect 1.0",
     "checkRecordPresent 1.0",

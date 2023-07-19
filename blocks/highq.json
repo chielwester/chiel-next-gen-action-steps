@@ -1,0 +1,5 @@
+{
+  "dependencies": [],
+  "functions": ["createHighqFolder 1.0", "uploadToHighq 1.0"],
+  "includes": []
+}

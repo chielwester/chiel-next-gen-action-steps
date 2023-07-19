@@ -1,5 +1,5 @@
 import FlatMapper from './FlatMapper';
-export default class RemoteBettyModel {
+class RemoteBettyModel {
     static async login(url, authProfileUuid, username, password) {
         const loginQuery = {
             query: `mutation login {
@@ -142,3 +142,4 @@ export default class RemoteBettyModel {
     }
 }
 RemoteBettyModel._queryFilter = '';
+export default RemoteBettyModel;

@@ -2,7 +2,7 @@
 /* eslint-disable class-methods-use-this */
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable no-console */
-export class RemoteModel {
+class RemoteModel {
     constructor(name, params, debugMode = false) {
         this._debugMode = false;
         this._modelName = "RemoteModel";
@@ -95,3 +95,4 @@ RemoteModel.REMOTE_LINK_PREFIX = "rmtLink";
 RemoteModel.REMOTE_LINK_TYPE_ONE = "One";
 RemoteModel.REMOTE_LINK_TYPE_MANY = "Many";
 RemoteModel.REMOTE_PROPERTY_PREFIX = "RmtProp";
+export { RemoteModel };

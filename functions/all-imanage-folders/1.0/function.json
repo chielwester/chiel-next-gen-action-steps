@@ -1,0 +1,53 @@
+{
+  "description": "Description",
+  "label": "All Imanage Folders",
+  "category": "iManage",
+  "icon": {
+    "name": "RemoteModelIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "customerId",
+      "label": "Customer ID",
+      "info": "The customer id in the format 1234",
+      "configuration": {
+        "placeholder": "1234"
+      }
+    },
+    {
+      "meta": {
+        "type": "Object"
+      },
+      "name": "params",
+      "label": "Params",
+      "info": "Parameters of the Data API query."
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "authToken",
+      "label": "authToken",
+      "info": "The authentication token to use in the iManage request",
+      "configuration": {
+        "placeholder": "token"
+      }
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Object"
+        }
+      },
+      "name": "response",
+      "label": "Response",
+      "info": "The Data API compliant query results and the total count."
+    }
+  ],
+  "yields": "NONE"
+}

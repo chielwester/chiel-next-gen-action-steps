@@ -1,0 +1,55 @@
+{
+  "description": "Description",
+  "label": "Create HighQ Folder",
+  "category": "Highq",
+  "icon": {
+    "name": "UploadIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "parentFolderId",
+      "label": "Parent Folder ID",
+      "info": "The parent folder where to add the new folder",
+      "configuration": {
+        "placeholder": "1234"
+      }
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "foldername",
+      "label": "Folder Name",
+      "info": "The name of the folder as it should appear in HighQ",
+      "configuration": {
+        "placeholder": "Example"
+      }
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "authToken",
+      "label": "authToken",
+      "info": "The authentication token to use in the HighQ request",
+      "configuration": {
+        "placeholder": "token"
+      }
+    },
+    {
+      "name": "result",
+      "label": "Folder ID",
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      }
+    }
+  ],
+  "yields": "NONE"
+}

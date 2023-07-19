@@ -1,0 +1,57 @@
+{
+  "description": "Description",
+  "label": "Fetch File",
+  "category": "iManage",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "name": "selectedModel",
+      "label": "Model",
+      "meta": {
+        "type": "Model"
+      }
+    },
+    {
+      "name": "propertyName",
+      "label": "Property Name",
+      "meta": {
+        "type": "Text"
+      }
+    },
+    {
+      "name": "customerId",
+      "label": "Customer ID",
+      "meta": {
+        "type": "Text"
+      }
+    },
+    {
+      "name": "libraryId",
+      "label": "Library ID",
+      "meta": {
+        "type": "Text"
+      }
+    },
+    {
+      "name": "documentId",
+      "label": "Document ID",
+      "meta": {
+        "type": "Text"
+      }
+    },
+    {
+      "name": "result",
+      "label": "Result",
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      }
+    }
+  ],
+  "yields": "NONE"
+}

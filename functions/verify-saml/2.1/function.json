@@ -1,0 +1,153 @@
+{
+  "description": "Verifies a SAML Response with a certificate and the issuer name to check if the signature is valid and the response is genuine",
+  "label": "Verify Saml",
+  "category": "Authentication",
+  "icon": {
+    "name": "UserKeyIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "issuer",
+      "label": "Issuer",
+      "info": "The issuer like configured in the Settings",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "samlResponse",
+      "label": "SAML Response",
+      "info": "The SAML Response you want to verify",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "certificate",
+      "label": "Certificate",
+      "info": "The certificate that was used to verify the signature",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "azureFunctionsKey",
+      "label": "Azure Functions Access Key",
+      "info": "The Azure Functions Access Key to get access to the verification service",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Boolean"
+      },
+      "name": "assertionSigned",
+      "label": "Signed Assertion?",
+      "info": "Is the ID provider signing the assertion (for example okta)?"
+    },
+    {
+      "meta": {
+        "type": "Boolean"
+      },
+      "name": "encryptedAssertion",
+      "label": "Encrypted Assertion?",
+      "info": "Is the ID provider encrypting the assertion?"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "privateKey",
+      "label": "Private Key",
+      "info": "The private key to decrypt the assertion",
+      "configuration": {
+        "dependsOn": [
+          {
+            "option": "encryptedAssertion",
+            "action": "HIDE"
+          }
+        ]
+      }
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "privateKeyPassword",
+      "label": "Private Key Password",
+      "info": "The password for the encrypted private key",
+      "configuration": {
+        "dependsOn": [
+          {
+            "option": "encryptedAssertion",
+            "action": "HIDE"
+          }
+        ]
+      }
+    },
+    {
+      "meta": {
+        "type": "Select",
+        "values": [
+          { "value": "encrypt-then-sign", "label": "Encrypt then Sign" },
+          { "value": "sign-then-encrypt", "label": "Sign then Encrypt" }
+        ]
+      },
+      "name": "messageSigningOrder",
+      "label": "Message Signing Order",
+      "info": "The order of signing versus encrypting"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Object"
+        }
+      },
+      "name": "result",
+      "label": "Response",
+      "info": "The entire decoded response from the SAML Response"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Boolean"
+        }
+      },
+      "name": "verificationResult",
+      "label": "Verification Succesful?",
+      "info": "Checkbox if the verification was succesful or not. Can be used in conditions"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "nameID",
+      "label": "Name ID",
+      "info": "The name ID from the saml response"
+    }
+  ],
+  "yields": "NONE"
+}

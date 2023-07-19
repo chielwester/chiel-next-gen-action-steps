@@ -1,0 +1,64 @@
+{
+  "description": "Upload a file to HighQ",
+  "label": "Upload To HighQ",
+  "category": "HighQ",
+  "icon": {
+    "name": "UploadIcon",
+    "color": "Blue"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "folderId",
+      "label": "Folder ID",
+      "info": "The folder id where the file should be uploaded to",
+      "configuration": {
+        "placeholder": "Dev!01"
+      }
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "filename",
+      "label": "Document name",
+      "info": "The name of the document as it should appear in the HighQ folder",
+      "configuration": {
+        "placeholder": "Example"
+      }
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "authToken",
+      "label": "authToken",
+      "info": "The authentication token to use in the HighQ request",
+      "configuration": {
+        "placeholder": "token"
+      }
+    },
+    {
+      "meta": {
+        "type": "Value",
+        "allowedKinds": ["FILE"]
+      },
+      "name": "fileURL",
+      "label": "File",
+      "info": "The file (url) you want to upload to HighQ"
+    },
+    {
+      "name": "result",
+      "label": "Result",
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      }
+    }
+  ],
+  "yields": "NONE"
+}

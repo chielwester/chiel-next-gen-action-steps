@@ -1,0 +1,5 @@
+{
+  "dependencies": [],
+  "functions": ["splitText 1.0", "fetchKeyFromJson 1.0"],
+  "includes": []
+}

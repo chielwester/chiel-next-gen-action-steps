@@ -1,0 +1,45 @@
+{
+  "description": "Description",
+  "label": "Fetch Key From Json",
+  "category": "Text functions",
+  "icon": {
+    "name": "ExpressionIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Object",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "json",
+      "label": "JSON Object",
+      "info": "The JSON Object"
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "key",
+      "label": "Key",
+      "info": "The key from the json object"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "result",
+      "label": "Result",
+      "info": "The result as text"
+    }
+  ],
+  "yields": "NONE"
+}

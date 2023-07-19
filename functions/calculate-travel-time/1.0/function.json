@@ -1,0 +1,119 @@
+{
+  "description": "Calculates travel time and distance between two addresses via the Google distance matrix api. Make sure you have an api key with the matrix api enabled for this purpose",
+  "label": "Calculate Travel Time",
+  "category": "Google",
+  "icon": {
+    "name": "PinIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "apiKey",
+      "label": "API Key",
+      "info": "The google api key with access to the distance matrix api. See https://console.cloud.google.com to enable and get an api key"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "origin",
+      "label": "Origin Address",
+      "info": "Set the starting point for the travel time. This can be an address or a geo location"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "destination",
+      "label": "Destination Address",
+      "info": "Set the destination point for the travel time. This can be an address or a geo location"
+    },
+    {
+      "meta": {
+        "type": "Select",
+        "default": "driving",
+        "values": [
+          {
+            "label": "Driving",
+            "value": "driving"
+          },
+          {
+            "label": "Walking",
+            "value": "walking"
+          },
+          {
+            "label": "Bicycling",
+            "value": "bicycling"
+          },
+          {
+            "label": "Transit",
+            "value": "transit"
+          }
+        ]
+      },
+      "name": "mode",
+      "label": "Travel Mode",
+      "info": "Select the travel mode to calculate"
+    },
+    {
+      "meta": {
+        "type": "Select",
+        "default": "best_guess",
+        "values": [
+          {
+            "label": "Best guess",
+            "value": "best_guess"
+          },
+          {
+            "label": "Pessimistic",
+            "value": "pessimistic"
+          },
+          {
+            "label": "Optimistic",
+            "value": "optimistic"
+          }
+        ]
+      },
+      "name": "trafficModel",
+      "label": "Traffic Model",
+      "info": "Select the traffic model to calculate"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Number"
+        }
+      },
+      "name": "distance",
+      "label": "Distance",
+      "info": "The distance in KM."
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Number"
+        }
+      },
+      "name": "duration",
+      "label": "Duration",
+      "info": "The duration in seconds it takes to travel this route."
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "status",
+      "label": "Status",
+      "info": "The status of the result for this trajectory, can be OK, NOT_FOUND, ZERO_RESULTS or MAX_ROUTE_LENGTH_EXCEEDED"
+    }
+  ],
+  "yields": "NONE"
+}

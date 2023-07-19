@@ -1,5 +1,23 @@
 {
-  "dependencies": [],
-  "functions": ["getImanageToken 1.0", "uploadToImanage 1.0"],
-  "includes": []
+  "dependencies": ["lodash"],
+  "functions": [
+    "getImanageToken 1.0",
+    "uploadToImanage 1.0",
+    "createImanageFolder 1.1",
+    "fetchFile 1.0",
+    "fixPropertyType 1.0",
+    "imanage 1.0",
+    "imanageLogin 1.0",
+    "imanageUploadDocument 1.0",
+    "jsonBuilder 1.0",
+    "objectBuilder 1.0",
+    "reassignObject 1.0",
+    "recursiveFetchObjectVariable 1.0",
+    "allImanageFolders 1.0",
+    "allImanageDocuments 1.0",
+    "oneImanageFolder 1.0",
+    "oneImanageDocument 1.0",
+    "downloadImanageDocument 1.0"
+  ],
+  "includes": ["./functions/utils"]
 }

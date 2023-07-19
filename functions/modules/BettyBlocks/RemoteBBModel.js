@@ -1,6 +1,9 @@
 var _a;
 import { RemoteModel } from './RemoteModel';
-export default class RemoteBBModel extends RemoteModel {
+class RemoteBBModel extends RemoteModel {
+    set fieldMap(fieldMap) {
+        this._fieldMap = fieldMap;
+    }
     constructor(name, params, appUuid, appIdentifier, debug = false, token = '') {
         super(name, params, debug);
         this._fieldMap = [];
@@ -10,9 +13,6 @@ export default class RemoteBBModel extends RemoteModel {
         this._modelName = 'RemoteBBModel';
         this._url = `https://${appIdentifier}/api/runtime/${appUuid}`;
         this._token = token;
-    }
-    set fieldMap(fieldMap) {
-        this._fieldMap = fieldMap;
     }
     static createRemoteResultsFromPaths(paths = []) {
         const result = {};
@@ -316,3 +316,4 @@ RemoteBBModel.remoteResultsToString = (obj) => Object.entries(obj)
     return key;
 })
     .join(' ');
+export default RemoteBBModel;
