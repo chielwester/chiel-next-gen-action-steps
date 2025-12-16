@@ -21,10 +21,10 @@ const sendEmail = async ({
   const body = await templateRequest.text();
 
   const smtpCredentials = {
-    host: 'smtp.flowmailer.net',
+    host: '',
     port: 587,
-    username: 'SN0QMhLT405ty4J',
-    password: 'RBgvG2ZBI8LwYI1',
+    username: '',
+    password: '',
     secure: false,
   };
   const engine = new Liquid();
