@@ -1,0 +1,133 @@
+{
+  "description": "Description",
+  "label": "Front Mail",
+  "category": "Misc",
+  "icon": {
+    "name": "MailIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text",
+        "validations": { "required": true }
+      },
+      "name": "token",
+      "label": "Token",
+      "info": "Front app token",
+      "advanced": false,
+      "configuration": {
+        "placeholder": "Front app token"
+      }
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "validations": { "required": true }
+      },
+      "name": "channel",
+      "label": "Channel",
+      "info": "Front app channel ID",
+      "advanced": false,
+      "configuration": {
+        "placeholder": ""
+      }
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "validations": { "required": true }
+      },
+      "name": "toEmail",
+      "label": "Recipient",
+      "info": "The email address of the recipient",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "sender",
+      "label": "Sender name",
+      "info": "The name of the sender",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "cc",
+      "label": "CC",
+      "info": "The email address of the CC",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "bcc",
+      "label": "BCC",
+      "info": "The email address of the BCC",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "subject",
+      "label": "Subject",
+      "info": "The subject of the email",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "MultilineText"
+      },
+      "name": "body",
+      "label": "Body Template",
+      "info": "The HTML body of the email with LiquidJS support",
+      "advanced": false,
+      "configuration": {
+        "placeholder": "This field supports HTML, CSS and LiquidJS for easy templating"
+      }
+    },
+    {
+      "info": "Select all the variables you want to have available in the template with a key",
+      "label": "Template Variables",
+      "meta": {
+        "type": "Map"
+      },
+      "name": "variables"
+    },
+    {
+      "info": "Select the attachments you want to send with this email. Specify the filename in the left column, the file url in the right",
+      "label": "Attachments",
+      "meta": {
+        "type": "Map"
+      },
+      "name": "attachments"
+    },
+    {
+      "info": "Select the collection of attachments you want to send with this email.",
+      "label": "Attachments (collection)",
+      "meta": {
+        "type": "Collection"
+      },
+      "name": "attachmentsCol"
+    },
+    {
+      "info": "Select the property which contains the file in the collection",
+      "label": "Property",
+      "meta": {
+        "type": "Property",
+        "model": "attachmentsCol",
+        "allowedKinds": ["FILE"]
+      },
+      "configuration": {
+        "dependsOn": ["attachmentsCol"]
+      },
+      "name": "attachmentsColProperty"
+    }
+  ],
+  "yields": "NONE"
+}

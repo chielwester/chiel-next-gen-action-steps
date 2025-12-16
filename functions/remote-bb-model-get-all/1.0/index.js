@@ -18,7 +18,6 @@ const remoteBbModelGetAll = async ({ name, params, token, appUuid, appIdentifier
             results = response.result.data[targetName].results || [];
         }
     }
-    console.log('BLAAT');
     return {
         response: {
             results,

@@ -1,0 +1,30 @@
+{
+  "description": "Description",
+  "label": "Start Of Month",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "name": "date",
+      "label": "Date",
+      "meta": {
+        "type": "Text",
+        "default": "2024-02-02"
+      }
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "result",
+      "label": "Resulting date beginning of month"
+    }
+  ],
+  "yields": "NONE"
+}

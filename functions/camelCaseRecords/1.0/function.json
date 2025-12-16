@@ -1,0 +1,31 @@
+{
+  "description": "Description",
+  "label": "Camel Case Records",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "records",
+      "label": "The Records as Input",
+      "info": "The records as input to camelcase"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "response",
+      "label": "Response",
+      "info": "The output records"
+    }
+  ],
+  "yields": "NONE"
+}

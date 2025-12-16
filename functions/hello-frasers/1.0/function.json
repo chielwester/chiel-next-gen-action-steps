@@ -1,0 +1,46 @@
+{
+  "description": "Description",
+  "label": "Hello Frasers",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "name": "firstName",
+      "label": "Firstname",
+      "meta": {
+        "type": "Text",
+        "default": "John"
+      }
+    },
+    {
+      "name": "lastName",
+      "label": "Lastname",
+      "meta": {
+        "type": "Text",
+        "default": "Doe"
+      }
+    },
+    {
+      "name": "model",
+      "label": "Model",
+      "meta": {
+        "type": "Model"
+      }
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Collection",
+          "model": "model"
+        }
+      },
+      "name": "result",
+      "label": "Resulting array"
+    }
+  ],
+  "yields": "NONE"
+}

@@ -1,0 +1,55 @@
+{
+  "description": "Description",
+  "label": "Render Json Response",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "MultilineText"
+      },
+      "name": "json",
+      "label": "The JSON as the result",
+      "info": "The json of the response body",
+      "advanced": false,
+      "configuration": {
+        "placeholder": "This field supports LiquidJS for easy templating"
+      }
+    },
+    {
+      "info": "Select all the variables you want to have available in the template with a key",
+      "label": "Template Variables",
+      "meta": {
+        "type": "Map"
+      },
+      "name": "variables"
+    },
+    {
+      "info": "The status code that will be returned by the endpoint",
+      "name": "statusCode",
+      "label": "Status Code",
+      "meta": {
+        "type": "Number",
+        "default": 200,
+        "validations": {
+          "required": true
+        }
+      }
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "response",
+      "label": "Response",
+      "info": "Response"
+    }
+  ],
+  "yields": "NONE"
+}

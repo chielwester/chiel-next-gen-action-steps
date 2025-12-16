@@ -1,0 +1,19 @@
+{
+  "description": "Wait the supplied number of milliseconds",
+  "label": "Wait Wait",
+  "category": "Misc",
+  "icon": {
+    "name": "ClockDashedIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Number"
+      },
+      "name": "time",
+      "label": "Time to wait in MS"
+    }
+  ],
+  "yields": "NONE"
+}

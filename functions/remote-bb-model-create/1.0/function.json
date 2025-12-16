@@ -1,0 +1,76 @@
+{
+  "description": "Remote BB Model - Create",
+  "label": "Remote BB Model - Create",
+  "category": "Remote models",
+  "icon": { "color": "Blue", "name": "DataJumpUpIcon" },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "name",
+      "label": "Name",
+      "info": ""
+    },
+    {
+      "meta": {
+        "type": "Object"
+      },
+      "name": "params",
+      "label": "Params",
+      "info": ""
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "appIdentifier",
+      "label": "App Hostname",
+      "info": "The complete hostname of the app's data api"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "appUuid",
+      "label": "App Uuid",
+      "info": ""
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "actionUuid",
+      "label": "Action Uuid",
+      "info": ""
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "token",
+      "label": "Token",
+      "info": ""
+    },
+    {
+      "meta": {
+        "type": "Boolean"
+      },
+      "name": "debug",
+      "label": "Debug",
+      "info": "Debug mode"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Object"
+        }
+      },
+      "name": "response",
+      "label": "Result as",
+      "info": ""
+    }
+  ],
+  "yields": "NONE"
+}

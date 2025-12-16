@@ -1,0 +1,52 @@
+{
+  "description": "Send an SMS via message bird",
+  "label": "Send Sms",
+  "category": "Notifications",
+  "icon": {
+    "name": "MobilePhoneIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "accessKey",
+      "label": "Message Bird Access Key",
+      "info": "The Access Key from Message Bird"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "workspaceId",
+      "label": "Message Bird Workspace ID",
+      "info": "The Workspace Id from Message Bird"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "channelId",
+      "label": "Message Bird Channel ID",
+      "info": "The Channel ID from Message Bird"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "message",
+      "label": "Text Message",
+      "info": "The Text message you want to send"
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "phoneNumber",
+      "label": "Phone Number",
+      "info": "The phone number as the receiver"
+    }
+  ],
+  "yields": "NONE"
+}

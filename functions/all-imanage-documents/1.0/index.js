@@ -95,7 +95,7 @@ const allImanageDocuments = async ({
 
   const requestUrl = `https://cloudimanage.com/api/v2/customers/${customerId}/libraries/${libraryId}${
     folder ? `/folders/${folder}/documents` : '/documents'
-  }?limit=${take}&offset=${skip}&total=true${name ? `&name=*${name}*` : ''}`;
+  }?limit=${take}&offset=${skip}&total=true${name ? `&name=${name}*` : ''}`;
   console.log('requesturl', requestUrl);
   const folderResponse = await fetch(requestUrl, {
     headers: {

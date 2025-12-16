@@ -1,0 +1,42 @@
+{
+  "description": "Description",
+  "label": "Read Json File",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Value",
+        "allowedKinds": ["FILE"]
+      },
+      "name": "fileURL",
+      "label": "File",
+      "info": "The file (url) you want to upload to HighQ"
+    },
+    {
+      "info": "The output format of the parsed data. Can be used in later steps to select the properties of this data",
+      "meta": {
+        "type": "SchemaModel"
+      },
+      "name": "schemaModel",
+      "label": "Schema Model"
+    },
+    {
+      "info": "The name of the variable you want the results in",
+      "label": "As",
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Array",
+          "dataType": "SCHEMA",
+          "schemaModel": "schemaModel"
+        }
+      },
+      "name": "as"
+    }
+  ],
+  "yields": "NONE"
+}

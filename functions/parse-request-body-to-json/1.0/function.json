@@ -1,0 +1,32 @@
+{
+  "description": "Description",
+  "label": "Parse Request Body To Json",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "input",
+      "label": "Request",
+      "info": "The request variable containing the JSON body",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Object"
+        }
+      },
+      "name": "result",
+      "label": "The JSON object as the result",
+      "info": "The result as the parsed JSON object"
+    }
+  ],
+  "yields": "NONE"
+}

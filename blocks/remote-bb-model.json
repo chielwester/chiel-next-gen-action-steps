@@ -3,7 +3,10 @@
   "functions": [
     "remoteBbModelGetOne 1.0",
     "remoteBbModelGetAll 1.0",
-    "getJwtTokenViaAction 1.0"
+    "getJwtTokenViaAction 1.0",
+    "remoteBbModelDelete 1.0",
+    "remoteBbModelCreate 1.0",
+    "remoteBbModelUpdate 1.0"
   ],
   "includes": ["./functions/modules", "./functions/modules/BettyBlocks"]
 }

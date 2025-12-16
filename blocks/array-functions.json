@@ -1,5 +1,9 @@
 {
   "dependencies": [],
-  "functions": ["addVariableToArray 1.0", "initArray 1.0"],
+  "functions": [
+    "addVariableToArray 1.0",
+    "initArray 1.0",
+    "parseTextToArray 1.0"
+  ],
   "includes": []
 }

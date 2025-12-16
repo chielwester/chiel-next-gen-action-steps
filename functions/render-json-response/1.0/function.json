@@ -1,0 +1,32 @@
+{
+  "description": "Description",
+  "label": "Render Json Response",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "MultilineText"
+      },
+      "name": "json",
+      "label": "The JSON as the result",
+      "info": "The json of the response body",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "response",
+      "label": "Response",
+      "info": "Response"
+    }
+  ],
+  "yields": "NONE"
+}

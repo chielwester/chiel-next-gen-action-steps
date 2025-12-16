@@ -1,0 +1,123 @@
+{
+  "description": "Get records through the hubspot graphql api",
+  "label": "All Hubspot Graphql",
+  "category": "Hubspot",
+  "icon": {
+    "name": "RemoteModelIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "name",
+      "label": "Name",
+      "info": "The name of the Data API query."
+    },
+    {
+      "name": "graphqlScope",
+      "label": "GraphQL Scope",
+      "meta": {
+        "type": "Select",
+        "default": "CRM",
+        "values": [
+          {
+            "label": "CRM",
+            "value": "CRM"
+          },
+          {
+            "label": "BLOG",
+            "value": "BLOG"
+          }
+        ]
+      }
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "default": "hs_object_id"
+      },
+      "name": "primaryKeyName",
+      "label": "Primary Key Name",
+      "info": "The name of Primary Key property in hubspot."
+    },
+    {
+      "meta": {
+        "type": "Boolean"
+      },
+      "name": "propertyBased",
+      "label": "Property based api?",
+      "info": "Check if this is an object based hubspot API with dynamic properties"
+    },
+    {
+      "meta": {
+        "type": "Boolean"
+      },
+      "name": "requiresAuthentication",
+      "label": "Require Authenticated User",
+      "info": "Check this if you require a user to be authenticated for this model. Uncheck if the data is Public (makes it available publicly for everyone!)"
+    },
+    {
+      "meta": {
+        "type": "Text",
+        "default": "/crm/v3/objects"
+      },
+      "name": "apiEndpoint",
+      "label": "apiEndpoint",
+      "info": "Type the api endpoint (eg /crm/v3/objects)"
+    },
+    {
+      "meta": {
+        "type": "Object"
+      },
+      "name": "params",
+      "label": "Params",
+      "info": "Parameters of the Data API query."
+    },
+    {
+      "meta": {
+        "type": "Map"
+      },
+      "name": "properties",
+      "label": "Properties",
+      "info": "The hubspot properties used in this model and how they translate to the model property names. Use the model property name as the variable name and the hubspot name as the value"
+    },
+    {
+      "meta": {
+        "type": "Map"
+      },
+      "name": "leafV2Properties",
+      "label": "Leaf Properties v2",
+      "info": "The hubspot properties that have are a leaf in the response, use the betty blocks property name and then the path in the object as the value for the record mapping"
+    },
+    {
+      "meta": {
+        "type": "Map"
+      },
+      "name": "propertyTypes",
+      "label": "Property Types",
+      "info": "Special property types like dates, booleans. Specify the name of the property and the type (eg. date, boolean)"
+    },
+    {
+      "meta": {
+        "type": "Map"
+      },
+      "name": "associationsV2",
+      "label": "Association Properties",
+      "info": "The hubspot properties that have are loaded via an association in the response, use the betty blocks property name as the key and the association name as the value"
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Object"
+        }
+      },
+      "name": "response",
+      "label": "Response",
+      "info": "The Data API compliant query results and the total count."
+    }
+  ],
+  "yields": "NONE"
+}

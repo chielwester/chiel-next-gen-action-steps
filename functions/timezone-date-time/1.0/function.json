@@ -1,0 +1,27 @@
+{
+  "description": "Converts the input date-time to a date-time in the provided timezone",
+  "label": "Time in Timezone",
+  "category": "Date / Time",
+  "icon": { "color": "Blue", "name": "DateTimeIcon" },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "time",
+      "label": "Time to convert",
+      "info": "The time you want to convert to provide timezone",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "timezone",
+      "label": "Timezone",
+      "info": "The used timezone",
+      "advanced": false
+    }
+  ],
+  "yields": "NONE"
+}

@@ -1,0 +1,33 @@
+{
+  "description": "Description",
+  "label": "Parse Text To Array",
+  "category": "Misc",
+  "icon": {
+    "name": "ActionsIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text"
+      },
+      "name": "input",
+      "label": "Text Input",
+      "info": "The text you want to convert to an array",
+      "advanced": false
+    },
+    {
+      "info": "The name of the variable you want the results in",
+      "label": "As",
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Array",
+          "dataType": "STRING"
+        }
+      },
+      "name": "as"
+    }
+  ],
+  "yields": "NONE"
+}

@@ -1,0 +1,10 @@
+{
+  "dependencies": ["lodash"],
+  "functions": [
+    "parseRequestBodyToJson 2.0",
+    "renderJsonResponse 2.1",
+    "fetchKeyFromJson 1.0",
+    "redirect 1.0"
+  ],
+  "includes": ["./functions/utils"]
+}

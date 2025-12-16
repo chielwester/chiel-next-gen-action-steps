@@ -1,0 +1,5 @@
+{
+  "dependencies": ["date-fns"],
+  "functions": ["startOfMonth 1.0"],
+  "includes": []
+}

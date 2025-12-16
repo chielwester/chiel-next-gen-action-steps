@@ -37,8 +37,6 @@ const remoteBbModelGetAll = async ({
     }
   }
 
-  console.log('BLAAT');
-
   return {
     response: {
       results,

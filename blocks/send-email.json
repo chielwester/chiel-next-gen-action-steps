@@ -1,0 +1,5 @@
+{
+  "dependencies": ["lodash"],
+  "functions": ["sendEmail 2.2"],
+  "includes": []
+}

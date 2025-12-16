@@ -1,0 +1,43 @@
+{
+  "description": "Description",
+  "label": "Redirect",
+  "category": "Web Flow",
+  "icon": {
+    "name": "PublicPageIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "meta": {
+        "type": "Text",
+        "default": "/questionnaire?questionnaire_id="
+      },
+      "name": "redirectURL",
+      "label": "Redirect URL",
+      "info": "The url to redirect to",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Value",
+        "allowedKinds": ["INTEGER", "STRING", "RECORD"]
+      },
+      "name": "key",
+      "label": "Key",
+      "info": "The key value of the questionnaire app",
+      "advanced": false
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Text"
+        }
+      },
+      "name": "redirect",
+      "label": "Redirect",
+      "info": "The Redirect output variable"
+    }
+  ],
+  "yields": "NONE"
+}
